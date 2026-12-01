@@ -1,0 +1,29 @@
+# Textos del calendario de Adviento.
+# Una línea por día:  número | título | mensaje
+# Puedes cambiar el título y el mensaje como quieras (también emojis).
+# No borres el número ni las dos barras | de cada línea.
+
+1 | Empezamos | ¡Feliz inicio del último mes, Adillita! Te amo ❤️
+2 | Nuestro árbol | En el sillón rojo, como si nos hubieran prestado el trono de Santa por un ratito. Uno de esos momentos que quiero repetir cada diciembre.
+3 | Cara con cara | Los brazos cruzados y las caras pegadas, sin posar nada. Una foto tranquila que me sigue gustando como el primer día.
+4 | El espejo rosa | Un abrazo frente al espejo y un perro pintado mirándonos desde la pared. Hasta la decoración sabía que esa foto iba a salir bonita.
+5 | Sin mirar a la cámara | En el césped y tan cerca que la cámara se quedó con nuestro pelo. Las mejores fotos a veces son las que no salen perfectas.
+6 | Por favor | Detrás, un neón que pedía «favor»; delante, un beso en la mejilla y una sonrisa con los ojos cerrados. Ese tipo de favores los quiero todos los días.
+7 | La sonrisa del local | Un vaso, una mesa cualquiera y la sonrisa más grande de todo el lugar. Hay tardes normales que se vuelven favoritas.
+8 | Bajo las luces | Hojas y bombillas encima, la cámara torcida y tú y yo sonriendo. Noches así quiero tener muchas más.
+9 | Capucha y risa | De noche en el carro: una capucha, una mueca de broma y una sonrisa enorme. Así somos cuando nadie nos mira.
+10 | Boca llena | Comida en la mano, tenedor en el aire y cero vergüenza. Contigo hasta comer es un plan.
+11 | El mismo equipo | Una camiseta de Italia, otra de España y el mismo equipo de siempre: tú y yo.
+12 | Coronas de papel | Coronas de papel y un beso lanzado a la cámara. Realeza por un día, con beso incluido.
+13 | Entre árboles | Árboles detrás, flores en el vestido y unos ojos cerrados de tanto reír. Una tarde de esas que dan ganas de repetir.
+14 | Luz azul | Luces azules, cachete con cachete y la mejor sonrisa de la noche. Esta foto brilla sola.
+15 | Todo en rojo | Luces rojas y mucha gente alrededor, y aun así la foto parece de película. Entre tanta gente, yo solo te veía a ti.
+16 | El trono rojo | En octubre la Navidad ya se había adelantado: árbol gigante, regalos dorados y un trono rojo solo para ti y para mí.
+17 | En la grada | En la grada, entre camisetas azules, con una lengua afuera y el selfie torcido. Contigo cualquier partido se gana.
+18 | Abrazo apretado | Un abrazo con todo el brazo y las caras pegadas. Así de cerca es como más me gusta estar.
+19 | Función con palomitas | Palomitas con estrellas y la película a punto de empezar. Mi asiento favorito siempre es el de al lado del tuyo.
+20 | Un 24 en globos | Corona, banda de «Feliz cumpleaños», pastel azul y un 24 enorme en globos plateados. Fíjate en el número: es el mismo de la estrella.
+21 | Beso en el cachete | Un beso en el cachete y una cara que no sabe disimular la felicidad. No hace falta decir más.
+22 | El ascensor | Un espejo de ascensor, un celular en la mano y un beso que no esperó a llegar al piso.
+23 | El oso gigante | Un oso de peluche enorme, con gorra y bufanda, y tú y yo a sus pies como si tuviéramos cinco años.
+24 | Nochebuena | Fuegos artificiales arriba, un mundo de gente alrededor y un beso que hizo desaparecer todo lo demás. Feliz Nochebuena: de todas nuestras fotos, esta es mi favorita.
