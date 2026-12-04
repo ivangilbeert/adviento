@@ -126,6 +126,7 @@ h1 em{display:block;font-style:normal;color:var(--luz);margin-top:-.08em}
 .mini-foto svg{width:44%;height:44%}
 .mini-num{display:block;margin-top:6px;font:700 12px/1.2 var(--texto);color:var(--arandano)}
 .mini-txt{display:block;font:400 22px/1.02 var(--pluma);word-spacing:.12em;color:var(--boli)}
+.mini-txt:empty{min-height:1.02em}
 .vacio-hilo{margin:4px 0 0;color:#4d6878}
 
 .toast{position:fixed;z-index:50;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,16px);opacity:0;pointer-events:none;transition:.3s;
@@ -162,6 +163,8 @@ h1 em{display:block;font-style:normal;color:var(--luz);margin-top:-.08em}
 .pol-fecha span+span{font-weight:400;color:#5d7383}
 .pol h2{margin:8px 0 4px;font:400 32px/1.05 var(--rotulo);color:var(--tinta)}
 .pol-msg{margin:0;font:400 25px/1.18 var(--pluma);word-spacing:.14em;color:var(--boli)}
+.pol h2:empty{min-height:1.05em}
+.pol-msg:empty{min-height:3.54em}
 .entra{animation:entra .65s cubic-bezier(.2,.8,.2,1)}
 @keyframes entra{from{opacity:0;transform:rotate(5deg) scale(.84) translateY(24px)}to{opacity:1;transform:rotate(-1.5deg)}}
 .nav{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
@@ -406,8 +409,8 @@ function pintarHilo() {
   $('fila').innerHTML = '<svg id="cordel" aria-hidden="true"></svg>' + (ns.length ? ns.map(n => {
     const d = DIAS[n] || {};
     const foto = d.foto ? '<img src="' + d.foto + '" alt="" loading="lazy" decoding="async" style="object-position:' + (d.pos || '50% 50%') + '">' : '<svg aria-hidden="true"><use href="#estrella"/></svg>';
-    return '<button class="mini" data-n="' + n + '" style="--r:' + ((n % 2 ? -1 : 1) * (1 + (n % 3))) + 'deg" aria-label="Ver día ' + n + ': ' + esc(d.titulo || 'pendiente') + '">' +
-      '<svg class="pinza" aria-hidden="true"><use href="#pinza"/></svg><span class="mini-foto">' + foto + '</span><span class="mini-num">' + n + ' de diciembre</span><span class="mini-txt">' + esc(d.titulo || 'Día ' + n) + '</span></button>';
+    return '<button class="mini" data-n="' + n + '" style="--r:' + ((n % 2 ? -1 : 1) * (1 + (n % 3))) + 'deg" aria-label="Ver día ' + n + (d.titulo ? ': ' + esc(d.titulo) : '') + '">' +
+      '<svg class="pinza" aria-hidden="true"><use href="#pinza"/></svg><span class="mini-foto">' + foto + '</span><span class="mini-num">' + n + ' de diciembre</span><span class="mini-txt">' + esc(d.titulo != null ? d.titulo : 'Día ' + n) + '</span></button>';
   }).join('') : '<p class="vacio-hilo">Aquí se irán colgando las fotos que descubras, una al lado de la otra.</p>');
   trazarCordel();
 }
@@ -853,7 +856,7 @@ function verPolaroid(n, enfocar) {
   $('polDia').textContent = may(fmt.format(fecha(n)));
   $('polCuando').textContent = d.cuando ? 'Foto de ' + d.cuando : '';
   $('polCuando').hidden = !d.cuando;
-  $('lbTitulo').textContent = d.titulo || (n === 24 ? 'Estrella 24' : 'Esfera ' + n);
+  $('lbTitulo').textContent = d.titulo != null ? d.titulo : (n === 24 ? 'Estrella 24' : 'Esfera ' + n);
   $('polMsg').textContent = d.mensaje || (d.foto ? '' : preview ? 'Pendiente: falta añadir la foto y el mensaje de este día.' : 'Esta foto viene en camino.');
   const img = $('polImg');
   img.style.objectPosition = d.pos || '50% 50%';
